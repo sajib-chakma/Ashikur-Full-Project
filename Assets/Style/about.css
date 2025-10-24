@@ -1,0 +1,355 @@
+/* <!-- ================== ABOUT SECTION ================== --> */
+.about-bg .container {
+    background-image: url('../images/Group 223.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: #F5F5F5;
+    padding: 65px 0;
+}
+
+.about-bg h2 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 46px;
+    color: #fff;
+     margin-top: 20px;
+}
+.about-bg p {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 190%;
+    text-align: center;
+    color: #fff;
+}
+
+/* ================== 2nd part ================== */
+.profile-section {
+    padding: 40px 0;
+    background-color: #F5F5F5;
+}
+.profile-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+.right-side {
+    flex: 1;
+}
+.right-side .intro {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 200%;
+    text-align: justify;
+    color: #7a7a7a;
+    margin-bottom: 105px;
+}
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 60px;
+}
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.label {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 190%;
+    color: #7a7a7a;
+    width: 130px;
+    flex-shrink: 0;
+}
+.value {
+    font-weight: 500;
+    color: #353535;
+}
+.value-1 {
+    font-weight: 500;
+}
+.right-side .btn a span{
+    margin-left: 12px;
+    display: flex;
+}
+.right-side .btn a{
+    background-color: #FFD233;
+    padding: 16px 20px;
+    display: inline-flex;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    align-items: center !important;
+    margin-left: -15px;
+    margin-top: 44px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+}
+.right-side .btn a:hover {
+    background-color: #FFD233;
+    color: #353535;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+.right-side .btn a span iconify-icon {
+    color: #fff;
+    transition: color 0.3s ease;
+}
+.right-side .btn a:hover span iconify-icon {
+    color: #353535;
+}
+.right-side .btn a {
+    transition: all 0.3s ease;
+}
+
+/* ================== 2nd part ================== */
+#resume {
+  padding: 100px 0;
+}
+#resume .section-title {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 40px;
+  color: #353535;
+  margin-bottom: 50px;
+  margin-left: 20px;
+}
+#resume .timeline {
+  position: relative;
+  margin-left: 40px;
+}
+#resume .timeline::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  border-left: 1px dashed #353535;
+}
+#resume .timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+  padding-left: 40px;
+}
+#resume .timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 0;
+  width: 45px;
+  height: 45px;
+  border: 1px dashed #353535;
+  border-radius: 50%;
+  background-color: #fff;
+  z-index: 1;
+}
+#resume .timeline-item::after {
+  content: "";
+  position: absolute;
+  left: -13px;
+  top: 10px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+#resume .timeline-item.green::after { background-color: #52AB70; }
+#resume .timeline-item.red::after { background-color: #F17676; }
+#resume .timeline-item.yellow::after { background-color: #FFD233; }
+#resume .timeline-item .year {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 190%;
+  color: #7a7a7a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#resume .timeline-item h4 {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 180%;
+  color: #353535;
+  margin-top: 5px;
+}
+#resume .timeline-item p,
+.education .timeline-item p {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px !important;
+  line-height: 200%;
+  color: #7a7a7a;
+  margin-top: 5px;
+}
+#resume .col-lg-6:nth-child(2) .timeline-item p {
+  font-size: 18px;
+}
+#skills h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  color: #2b2b2b;
+}
+.skill-item {
+  width: 100%;
+  margin-bottom: 30px;
+}
+.skill-name {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 14px;  
+  color: #2b2b2b;
+}
+.skill-percent {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 15px; 
+}
+.progress {
+  height: 6px; 
+  background-color: #e5e5e5;
+  border-radius: 2px;
+  margin-top: 5px; 
+}
+.progress-bar {
+  border-radius: 2px;
+}
+
+/* ======= MOBILE RESPONSIVE STYLES (768px and below) ======= */
+@media (max-width: 768px) {
+  /* <!-- ========== ABOUT SECTION ============== --> */
+  .about-bg .container {
+    padding: 40px 20px;
+    background-size: cover;
+  }
+  .about-bg h2 {
+    font-size: 32px;
+    margin-top: 15px;
+    text-align: center;
+  }
+  .about-bg p {
+    font-size: 14px;
+    line-height: 170%;
+  }
+  /* ================== 2nd part ================== */
+  .profile-section {
+    padding: 30px 20px;
+  }
+  .profile-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+    .left-side {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .left-side img {
+    max-width: 300px;
+    height: auto;
+    width: 100%;
+  }
+  .right-side .intro {
+    font-size: 16px;
+    line-height: 180%;
+    margin-bottom: 40px;
+    text-align: left;
+  }
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .info-item {
+    margin-bottom: 8px;
+  }
+  .label {
+    font-size: 16px;
+    width: 110px;
+  }
+  .value {
+    font-size: 16px;
+  }
+  .right-side .btn a {
+    padding: 14px 18px;
+    font-size: 18px;
+    margin-left: 0;
+    margin-top: 30px;
+    width: 100%;
+    justify-content: center;
+  }
+  /* ================== RESUME SECTION ================== */
+  #resume {
+    padding: 60px 20px;
+  }
+  #resume .section-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+    margin-left: 0;
+    text-align: center;
+  }
+  #resume .timeline {
+    margin-left: 20px;
+  }
+  #resume .timeline::before {
+    left: 0;
+  }
+  #resume .timeline-item {
+    padding-left: 30px;
+    margin-bottom: 30px;
+  }
+  #resume .timeline-item::before {
+    left: -15px;
+    width: 35px;
+    height: 35px;
+  }
+  #resume .timeline-item::after {
+    left: -8px;
+    top: 8px;
+    width: 20px;
+    height: 20px;
+  }
+  #resume .timeline-item .year {
+    font-size: 14px;
+  }
+  #resume .timeline-item h4 {
+    font-size: 18px;
+  }
+  #resume .timeline-item p,
+  .education .timeline-item p {
+    font-size: 16px !important;
+    line-height: 180%;
+  }
+  /* ================== SKILLS SECTION ================== */
+  #skills{
+    margin: 0 20px 0 20px;
+  }
+  #skills h3 {
+    font-size: 22px;
+    text-align: center;
+  }
+  .skill-item {
+    margin-bottom: 20px;
+  }
+  .skill-name {
+    font-size: 13px;
+  }
+  .skill-percent {
+    font-size: 14px;
+  }
+  .progress {
+    height: 5px;
+    margin-top: 3px;
+  }
+}
